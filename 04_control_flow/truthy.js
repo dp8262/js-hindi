@@ -26,6 +26,11 @@ const defaultAge = 25;
 const age = userAge ?? defaultAge;
 console.log(age); // Output: 25
 
+let name = null;
+let text = "missing";
+let result = name ?? text;
+console.log("The name is " + result); // Output: missing
+
 // Ternary Operator
 // The ternary operator is a shorthand way of writing an if-else statement. It takes three operands: a condition, an expression to execute if the condition is true, and an expression to execute if the condition is false.  
 // condition ? expressionIfTrue : expressionIfFalse
