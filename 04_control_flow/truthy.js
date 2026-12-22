@@ -28,6 +28,11 @@ console.log(age); // Output: 25
 
 // Ternary Operator
 // The ternary operator is a shorthand way of writing an if-else statement. It takes three operands: a condition, an expression to execute if the condition is true, and an expression to execute if the condition is false.  
+// condition ? expressionIfTrue : expressionIfFalse
+
+const iceTeaPrice = 100;
+const iceTeaMessage = iceTeaPrice > 50 ? "Ice tea is expensive." : "Ice tea is affordable.";
+console.log(iceTeaMessage); // Output: Ice tea is expensive.
 
 const isLoggedIn = true;
 const message = isLoggedIn ? "Welcome back!" : "Please log in.";
