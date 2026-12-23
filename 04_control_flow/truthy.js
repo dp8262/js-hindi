@@ -23,7 +23,7 @@ if(Object.  keys(emptyString).length === 0) {
 
 const userAge = null;
 const defaultAge = 25;
-const age = userAge ?? defaultAge;
+const age = userAge ?? defaultAge; 
 console.log(age); // Output: 25
 
 let name = null;
