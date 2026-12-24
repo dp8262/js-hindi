@@ -23,6 +23,7 @@ const newbooks=books.filter((book)=>{
 console.log(newbooks);
 
 //filter method with objects and multiple conditions
+
 const newbooks2=books.filter((book)=>{
   return book.year>2010 && book.genre==="Fiction";
 });
